@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MS Agro Industries</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body { font-family: 'Poppins', sans-serif; }
+
+.machine-card {
+  transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.machine-card:hover {
+  transform: perspective(1000px) rotateX(5deg) rotateY(-5deg) scale(1.03);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body class="text-gray-800">
+
+<!-- HERO -->
+<section class="relative h-[85vh] bg-cover bg-center"
+style="background-image:url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');">
+<div class="absolute inset-0 bg-black/60"></div>
+<div class="relative h-full flex items-center justify-center text-center text-white px-4">
+  <div>
+    <h1 class="text-4xl md:text-6xl font-extrabold mb-4">MS Agro Industries</h1>
+    <p class="text-lg md:text-2xl mb-6">
+      Powering Agriculture with Modern Machinery
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="#products" class="bg-yellow-500 px-6 py-3 rounded-xl text-black font-semibold">Our Products</a>
+      <a href="#contact" class="bg-green-600 px-6 py-3 rounded-xl font-semibold">Contact Us</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="py-14 px-6 md:px-20 bg-[#f5f1e8]">
+<h2 class="text-3xl font-bold text-green-800 mb-4">About MS Agro Industries</h2>
+<p class="max-w-4xl text-lg">
+MS Agro Industries is a trusted manufacturer of combine harvesters, straw reapers,
+rotavators and agro machinery. We deliver strong, reliable machines designed for
+Indian farms and global standards.
+</p>
+</section>
+
+<!-- PRODUCTS WITH YOUR IMAGES -->
+<section id="products" class="py-16 px-6 md:px-20 bg-gray-100">
+<h2 class="text-3xl font-bold text-green-800 mb-10 text-center">
+Our Machinery
+</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+<!-- IMAGE 1 -->
+<div class="machine-card bg-white rounded-2xl overflow-hidden shadow-lg">
+<img src="photo1.jpg" class="w-full h-64 object-contain bg-white p-4">
+<div class="p-5 text-center">
+<h3 class="text-xl font-semibold">MS Straw Reaper</h3>
+<p class="text-gray-600 mt-2">High-performance straw management machine</p>
+</div>
+</div>
+
+<!-- IMAGE 2 -->
+<div class="machine-card bg-white rounded-2xl overflow-hidden shadow-lg">
+<img src="photo2.jpg" class="w-full h-64 object-contain bg-white p-4">
+<div class="p-5 text-center">
+<h3 class="text-xl font-semibold">MS Rotary Tiller / Rotavator</h3>
+<p class="text-gray-600 mt-2">Heavy-duty soil preparation equipment</p>
+</div>
+</div>
+
+<!-- IMAGE 3 -->
+<div class="machine-card bg-white rounded-2xl overflow-hidden shadow-lg">
+<img src="photo3.jpg" class="w-full h-64 object-contain bg-white p-4">
+<div class="p-5 text-center">
+<h3 class="text-xl font-semibold">MS 985 Combine Harvester</h3>
+<p class="text-gray-600 mt-2">Powerful harvesting solution for wheat & rice</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-16 px-6 md:px-20 bg-green-800 text-white">
+<h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+
+<div class="space-y-3 text-lg">
+<p>📞 Mobile: <b>9814430002</b></p>
+<p>💬 WhatsApp: <b>9814430002</b></p>
+<p>✉️ Email: <b>princedaheon2600@gmail.com</b></p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white text-center py-5">
+© 2025 MS Agro Industries. All Rights Reserved.
+</footer>
+
+</body>
+</html>
